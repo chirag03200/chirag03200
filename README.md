@@ -40,4 +40,4 @@
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/chiragjain0310
-- Email: Your Email
+- Email: chirag.it27@gmail.com
