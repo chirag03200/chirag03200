@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Chirag Jain 👋
 
-<!--
-**chirag03200/chirag03200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 Computer Science Student
+- 🤖 Aspiring Machine Learning Engineer
+- 💻 Python Developer
+- 🧠 DSA & LeetCode Enthusiast
+- 📊 Interested in AI, ML & Data Science
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+- Python
+- SQL
+- C++
+
+### Machine Learning
+- Scikit-Learn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+### Web Development
+- HTML
+- CSS
+- JavaScript
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- Streamlit
+
+## 🔥 Current Focus
+- Machine Learning
+- Deep Learning
+- Data Science Projects 
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/chiragjain0310
+- Email: Your Email
